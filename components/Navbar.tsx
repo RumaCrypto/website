@@ -6,42 +6,40 @@ import { useTranslations } from "@/context/translations/TranslationsContext";
 import LanguageSelector from "@/components/LanguageSelector";
 import { appUrl } from "@/lib/appConfig";
 
-/** `inverse` sits on the blue hero of the landing; the default sits on white. */
-export default function Navbar({ lang, tone = "ink" }: { lang: string; tone?: "ink" | "inverse" }) {
+/** A floating pill that stays at the top while the page scrolls under it. */
+export default function Navbar({ lang }: { lang: string }) {
   const t = useTranslations("nav");
-  const inverse = tone === "inverse";
 
   const navLinks = [
     { label: t("send"), href: `/${lang}#envios` },
     { label: t("qr"), href: `/${lang}#qr` },
     { label: t("how"), href: `/${lang}#empezar` },
+    { label: t("beta"), href: `/${lang}#beta` },
   ];
 
   return (
-    <header className={`frame nav ${inverse ? "nav--inverse" : ""}`}>
-      <Link href={`/${lang}`} aria-label={t("home")} className="flex items-center">
-        <Image
-          src={inverse ? "/logo-full-white.svg" : "/logo-full.svg"}
-          alt="Ruma"
-          width={84}
-          height={32}
-          priority
-          className="h-9 w-auto"
-        />
-      </Link>
+    <header className="nav-wrap">
+      <div className="frame">
+        <div className="nav">
+          <Link href={`/${lang}`} aria-label={t("home")} className="flex items-center">
+            <Image src="/logo-full.svg" alt="Ruma" width={84} height={32} priority className="h-8 w-auto" />
+          </Link>
 
-      <div className="nav__right">
-        <nav className="nav__links">
-          {navLinks.map((item) => (
-            <a key={item.href} href={item.href} className="nav__link">
-              {item.label}
+          <nav className="nav__links">
+            {navLinks.map((item) => (
+              <a key={item.href} href={item.href} className="nav__link">
+                {item.label}
+              </a>
+            ))}
+          </nav>
+
+          <div className="nav__right">
+            <LanguageSelector currentLocale={lang} tone="ink" />
+            <a href={appUrl} className="button button--small button--ink">
+              {t("open_app")}
             </a>
-          ))}
-        </nav>
-        <LanguageSelector currentLocale={lang} tone={inverse ? "inverse" : "ink"} />
-        <a href={appUrl} className={`button button--small ${inverse ? "button--white" : "button--ink"}`}>
-          {t("open_app")}
-        </a>
+          </div>
+        </div>
       </div>
     </header>
   );

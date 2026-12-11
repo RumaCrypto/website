@@ -1,0 +1,282 @@
+{
+  "title": "RUMA Privacy Policy",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "1. Controller and scope"
+    },
+    {
+      "type": "p",
+      "text": "1.1. This Privacy Policy explains how the personal data of those who use the RUMA platform, available at app.ruma.live (the \"Platform\"), is collected, used, shared and protected."
+    },
+    {
+      "type": "p",
+      "text": "1.2. The data controller is Daniel Arroyo, with RUC 0930875299001 and domiciled in Guayaquil, Ecuador, who operates the Platform under the RUMA brand (\"RUMA\", \"we\"). Contact for privacy matters: info@ruma.live."
+    },
+    {
+      "type": "p",
+      "text": "1.3. This Policy complies with Ecuador's Organic Law on Personal Data Protection (Ley Orgánica de Protección de Datos Personales, LOPDP) and forms part of the RUMA Terms and Conditions. Capitalized words have the meaning given to them in those Terms."
+    },
+    {
+      "type": "p",
+      "text": "1.4. By registering and accepting this Policy, the User declares that they have read and understand it. When a processing activity requires their consent, it will be requested expressly and separately."
+    },
+    {
+      "type": "h2",
+      "text": "2. What data is processed and who processes it"
+    },
+    {
+      "type": "p",
+      "text": "RUMA does not store Users' personal data on its own servers. The data the service needs is processed by specialized third parties, each for a specific function."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Data",
+        "Who processes it",
+        "What for"
+      ],
+      "rows": [
+        [
+          "Email and passkey",
+          "Privy",
+          "Signing in and creating the Self-custody Account"
+        ],
+        [
+          "Self-custody Account address",
+          "Privy and the blockchain network, which is public",
+          "Receiving and sending USDC"
+        ],
+        [
+          "Identity document, selfie and other verification data (KYC)",
+          "P2P.me",
+          "Verifying the User's identity"
+        ],
+        [
+          "Transaction data: amounts, dates, order number",
+          "P2P Protocol",
+          "Executing the Transaction and resolving disputes"
+        ],
+        [
+          "User's bank details",
+          "They travel encrypted directly to the Merchant. Neither RUMA nor P2P.me can see them",
+          "Sending or receiving the local currency"
+        ],
+        [
+          "IP address, browser and technical logs",
+          "Vercel, which hosts the Platform",
+          "Operation, security and error monitoring"
+        ],
+        [
+          "Email of those who subscribe to news on ruma.live",
+          "RUMA",
+          "Sending news, only with consent"
+        ],
+        [
+          "Messages sent to support",
+          "RUMA",
+          "Handling questions and complaints"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The fingerprint or facial recognition of the passkey is verified inside the User's device: RUMA does not receive it. Nor does RUMA know or store the private keys of the Self-custody Account."
+    },
+    {
+      "type": "h2",
+      "text": "3. What the data is used for and legal basis"
+    },
+    {
+      "type": "p",
+      "text": "Each use of data rests on a legal basis recognized by the LOPDP."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Purpose",
+        "Legal basis"
+      ],
+      "rows": [
+        [
+          "Signing in and operating the Self-custody Account",
+          "Performance of the contract (Terms and Conditions)"
+        ],
+        [
+          "Verifying the User's identity",
+          "Legal obligation and performance of the contract. Consent for biometric data is requested by P2P.me"
+        ],
+        [
+          "Executing Transactions and handling disputes",
+          "Performance of the contract"
+        ],
+        [
+          "Keeping the Platform secure, preventing fraud and monitoring errors",
+          "RUMA's legitimate interest"
+        ],
+        [
+          "Responding to requests from judges, prosecutors or other authorities",
+          "Legal obligation"
+        ],
+        [
+          "Handling support questions",
+          "Performance of the contract"
+        ],
+        [
+          "Sending news and promotions",
+          "Express consent, which the User may withdraw at any time"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "3.1. RUMA does not sell or rent personal data."
+    },
+    {
+      "type": "p",
+      "text": "3.2. RUMA does not make automated decisions about Users. The P2P Protocol may assign Merchants or set limits automatically, under its own rules."
+    },
+    {
+      "type": "h2",
+      "text": "4. Third parties that process data"
+    },
+    {
+      "type": "p",
+      "text": "These third parties provide parts of the service and process data under their own privacy policies, which also apply to the User."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Third party",
+        "Function"
+      ],
+      "rows": [
+        [
+          "Privy",
+          "Sign-in and Self-custody Account"
+        ],
+        [
+          "P2P.me and its operators",
+          "Identity verification (KYC) and execution of Transactions"
+        ],
+        [
+          "Assigned Merchant",
+          "Receives the encrypted bank details to send or receive the local currency"
+        ],
+        [
+          "Vercel",
+          "Platform hosting and error monitoring"
+        ],
+        [
+          "Competent authorities (UAFE, Prosecutor's Office, judges, SRI)",
+          "Only upon a valid legal request"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "4.1. International transfers. Privy and Vercel operate from abroad, mainly the United States, and P2P.me operates outside Ecuador. By accepting this Policy, the User consents to these transfers, which are necessary to provide the service, in accordance with the LOPDP."
+    },
+    {
+      "type": "p",
+      "text": "4.2. If RUMA adds another provider that processes personal data, it will update this Policy."
+    },
+    {
+      "type": "p",
+      "text": "4.3. If RUMA reorganizes, merges or sells its business, the Platform and the little data RUMA processes may pass to the new owner, who must respect this Policy."
+    },
+    {
+      "type": "h2",
+      "text": "5. Retention, security and blockchain"
+    },
+    {
+      "type": "p",
+      "text": "5.1. Because RUMA does not store Users' data on its own servers, the retention periods for access, verification and Transaction data are set by Privy, P2P.me and Vercel in their policies. RUMA keeps the emails on its news list until the person unsubscribes, and support messages for as long as needed to handle the case or as required by law."
+    },
+    {
+      "type": "p",
+      "text": "5.2. RUMA designed the Platform not to store personal data, which reduces the risk of leaks. The third parties that process data apply their own security measures, and communication with the Platform is encrypted. No system is completely secure, so RUMA cannot guarantee that a breach will never occur."
+    },
+    {
+      "type": "p",
+      "text": "5.3. If a security breach affecting personal data occurs, RUMA will notify the data protection authority and the affected Users, in the manner and within the time limits required by the LOPDP."
+    },
+    {
+      "type": "p",
+      "text": "5.4. Blockchain. USDC transactions are recorded on a public and permanent blockchain network. RUMA cannot modify or delete them. RUMA does not publish the link between the User's identity and their Self-custody Account address, but third parties could infer it by analyzing the blockchain."
+    },
+    {
+      "type": "p",
+      "text": "5.5. The User must also protect their data: not share their credentials and notify RUMA immediately if they suspect unauthorized access."
+    },
+    {
+      "type": "h2",
+      "text": "6. User rights"
+    },
+    {
+      "type": "p",
+      "text": "6.1. Under the LOPDP, the User has the right to:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Access: know what data of theirs RUMA processes and why.",
+        "Rectification and updating: correct inaccurate or incomplete data.",
+        "Erasure: ask for their data to be deleted when it is no longer necessary.",
+        "Objection: object to certain processing, such as receiving advertising.",
+        "Portability: receive their data in a structured, commonly used format.",
+        "Suspension of processing: ask for the use of their data to be limited in the cases provided for by law.",
+        "Not to be subject to automated decisions that affect them without human intervention.",
+        "Withdraw their consent at any time, without affecting processing carried out before."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "6.2. To exercise these rights, the User must write to info@ruma.live from their registered email, stating which right they are exercising. RUMA may ask them to confirm their identity and will respond within the time limits set by the LOPDP."
+    },
+    {
+      "type": "p",
+      "text": "6.3. Some data is not directly controlled by RUMA: access data is held by Privy and verification data by P2P.me. If the User asks to access or delete it, RUMA will guide them or forward their request to that third party. Blockchain records cannot be deleted, and P2P.me may be required to keep verification data under anti-money-laundering rules."
+    },
+    {
+      "type": "p",
+      "text": "6.4. If the User considers that their rights were not respected, they may file a complaint with Ecuador's Superintendency of Personal Data Protection (Superintendencia de Protección de Datos Personales)."
+    },
+    {
+      "type": "h2",
+      "text": "7. Final provisions"
+    },
+    {
+      "type": "h3",
+      "text": "Cookies and similar technologies"
+    },
+    {
+      "type": "p",
+      "text": "7.1. The Platform only uses the cookies and local storage needed to work and keep the session signed in. It does not use advertising or tracking cookies, or analytics tools such as Google Analytics. If RUMA adds any in the future, it will update this Policy and ask for consent where the law requires it."
+    },
+    {
+      "type": "h3",
+      "text": "Minors"
+    },
+    {
+      "type": "p",
+      "text": "7.2. The Platform is only for people over 18. If RUMA detects that a minor is using it, it will block their access and ask the relevant third parties to delete their data, except data the law requires to be kept."
+    },
+    {
+      "type": "h3",
+      "text": "Changes to this Policy"
+    },
+    {
+      "type": "p",
+      "text": "7.3. RUMA may update this Policy. Significant changes will be announced on the Platform or by email before they take effect. If a change requires new consent, RUMA will request it expressly."
+    },
+    {
+      "type": "h3",
+      "text": "Contact"
+    },
+    {
+      "type": "p",
+      "text": "7.4. For any question about this Policy or about their data, the User may write to info@ruma.live. Controller: Daniel Arroyo, RUC 0930875299001, Guayaquil, Ecuador."
+    }
+  ]
+}

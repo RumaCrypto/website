@@ -1,14 +1,14 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import Methods from "@/components/Methods";
-import QrPay from "@/components/QrPay";
-import Invest from "@/components/Invest";
-import HowItWorks from "@/components/HowItWorks";
 import Partners from "@/components/Partners";
+import Simplicity from "@/components/Simplicity";
+import Features from "@/components/Features";
+import HowItWorks from "@/components/HowItWorks";
+import BetaFaq from "@/components/BetaFaq";
 import WaitlistCTA from "@/components/WaitlistCTA";
+import FinalCta from "@/components/FinalCta";
 import Footer from "@/components/Footer";
 import RevealObserver from "@/components/RevealObserver";
-import { getSellRates } from "@/lib/rates";
 
 export default async function HomePage({
   params,
@@ -16,20 +16,19 @@ export default async function HomePage({
   params: Promise<{ lang: string }>;
 }) {
   const { lang } = await params;
-  // P2P.ME's sell prices, read on the server and cached for a minute
-  const rates = await getSellRates();
 
   return (
     <>
       <Navbar lang={lang} />
       <main>
         <Hero lang={lang} />
-        <Methods lang={lang} rates={rates} />
-        <QrPay lang={lang} />
-        <Invest lang={lang} />
-        <HowItWorks lang={lang} />
         <Partners />
+        <Simplicity />
+        <Features lang={lang} />
+        <HowItWorks lang={lang} />
+        <BetaFaq />
         <WaitlistCTA lang={lang} />
+        <FinalCta lang={lang} />
       </main>
       <Footer lang={lang} />
       <RevealObserver />

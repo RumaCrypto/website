@@ -1,25 +1,27 @@
 {
   "metadata": {
-    "title": "Ruma — Envía dólares a la app de tu familia",
-    "description": "Envía dólares a tu familia en Latinoamérica, directo a su Yape, PIX o MercadoPago, y paga cualquier QR con tu saldo."
+    "title": "Ruma (Beta) — Envía dólares a la app de tu familia",
+    "description": "Ruma está en Beta. Envía dólares desde tu propia billetera directo al Yape, PIX o MercadoPago de tu familia, y paga con QR. Ruma no guarda tu dinero."
   },
   "nav": {
     "send": "Envíos",
     "qr": "Pagos QR",
     "how": "Cómo empezar",
-    "open_app": "Abrir Ruma",
-    "home": "Ruma, inicio"
+    "open_app": "Probar la beta",
+    "home": "Ruma, inicio",
+    "beta": "Qué es la Beta"
   },
   "hero": {
     "line_1": "Envía dólares",
     "line_2": "a tu familia",
     "lead": "Les llega directo a su Yape, PIX o MercadoPago, aunque no tengan Ruma.",
-    "cta": "Abrir Ruma",
+    "cta": "Probar la beta",
     "cta_note": "Funciona en tu navegador. No hay nada que instalar.",
     "recipient": "Mamá",
     "sent_title": "¡Enviado!",
     "sent_to": "Mamá",
-    "countries": "{n} países"
+    "beta_tag": "Beta",
+    "beta_text": "Versión de prueba: puede tener errores"
   },
   "rails": {
     "countries": {
@@ -53,19 +55,8 @@
       }
     }
   },
-  "qr": {
-    "heading": "Paga con QR en la tienda",
-    "text": "Escanea el código y paga con tu saldo en dólares. Funciona con los QR de:",
-    "methods": [
-      "PIX",
-      "MercadoPago",
-      "DeUna",
-      "Yape",
-      "QR Simple"
-    ]
-  },
   "how": {
-    "heading": "Empieza en cuatro pasos",
+    "heading": "Cómo empezar",
     "steps": [
       {
         "title": "Ábrela en la web",
@@ -76,8 +67,8 @@
         "body": "Eliges cómo entrar: con tu correo electrónico o con la biometría de tu teléfono."
       },
       {
-        "title": "Carga dólares desde tu banco",
-        "body": "Desde Brasil, Argentina, México, Venezuela o Colombia."
+        "title": "Agrega dólares a tu billetera",
+        "body": "Los compras con tu banco y quedan en tu propia billetera, no en Ruma."
       },
       {
         "title": "Envía o paga",
@@ -97,7 +88,7 @@
   },
   "waitlist": {
     "heading": "Entérate de lo nuevo",
-    "text": "Te escribimos cuando lleguen países nuevos y las apps de las tiendas. No compartimos tu correo con nadie.",
+    "text": "Te escribimos cuando haya mejoras en la Beta y lleguen las apps de las tiendas. No compartimos tu correo con nadie.",
     "placeholder": "tu@correo.com",
     "input_label": "Tu correo",
     "cta": "Avísame",
@@ -106,12 +97,17 @@
     "sending": "Enviando…"
   },
   "footer": {
-    "invite": "Envía tu primer dólar hoy",
-    "cta": "Abrir Ruma",
-    "links_label": "Ruma en otros lugares",
+    "links_label": "Síguenos",
     "link_contact": "Habla con el fundador",
     "link_beta": "Beta para Android",
-    "rights": "Todos los derechos reservados."
+    "rights": "Todos los derechos reservados.",
+    "disclaimer": "Ruma está en fase Beta y puede tener errores. Ruma no es un banco ni una entidad financiera: no recibe depósitos, no guarda el dinero de sus usuarios y no ofrece inversiones ni rendimientos. Tus fondos están en tu propia billetera y solo tú los controlas.",
+    "product_label": "Producto",
+    "link_home": "Inicio",
+    "link_beta_faq": "Qué es la Beta",
+    "legal_label": "Legal",
+    "link_terms": "Términos y condiciones",
+    "link_privacy": "Política de privacidad"
   },
   "beta_banner": {
     "prefix": "¿En Android?",
@@ -144,19 +140,75 @@
     "feedback_body": "Cuéntanos — cada reporte ayuda.",
     "feedback_cta": "Enviar feedback"
   },
-  "methods": {
-    "heading": "Así le llega a tu familia",
-    "sub": "Tú envías dólares y tu familia los recibe en su moneda, en la app que ya usa. Ellos no necesitan Ruma.",
-    "question": "¿Dónde está tu familia?",
-    "you": "Tú",
-    "you_sub": "en dólares",
-    "ruma_sub": "lo convierte y lo envía",
-    "reference": "*Valor de referencia"
+  "features": {
+    "heading": "Beneficios",
+    "send": {
+      "title": "Envía a la app de tu familia",
+      "body": "Tú envías dólares y ellos los reciben en su moneda, en la app que ya usan."
+    },
+    "qr": {
+      "title": "Paga con QR en la tienda",
+      "body": "Escanea el código y paga con los dólares de tu billetera."
+    },
+    "custody": {
+      "title": "No custodial",
+      "body": "Tus llaves, tu dinero. Tu billetera es tuya y solo tú la controlas: Ruma no guarda tus fondos."
+    },
+    "qr_methods": [
+      "PIX",
+      "MercadoPago",
+      "DeUna",
+      "Yape",
+      "QR Simple"
+    ],
+    "deposit": {
+      "title": "Deposita desde",
+      "body": "Carga dólares a tu billetera desde un exchange, P2P o cualquier wallet."
+    },
+    "deposit_sources": {
+      "wallet": "Otra wallet",
+      "more": "Más"
+    },
+    "base": {
+      "title": "Construido sobre Base",
+      "body": "Ruma funciona sobre Base, una red de Ethereum rápida y de bajo costo para mover dólares digitales."
+    }
   },
-  "invest": {
-    "badge": "Próximamente",
-    "heading": "Inversiones en la app",
-    "text": "Pronto vas a poder hacer crecer tus dólares desde Ruma, en el mismo lugar donde envías y pagas.",
-    "action": "Avísame cuando esté listo"
+  "beta_faq": {
+    "badge": "Beta",
+    "heading": "Ruma está en Beta",
+    "text": "Es una versión temprana que estamos probando con las primeras personas. Antes de usarla, esto es lo que tienes que saber.",
+    "feedback": "¿Algo no funciona?",
+    "feedback_cta": "Cuéntanos en Telegram",
+    "items": [
+      {
+        "q": "¿Qué significa que Ruma esté en Beta?",
+        "a": "Que es una versión de prueba. Puede tener errores, y algunas funciones pueden cambiar o dejar de funcionar mientras la mejoramos."
+      },
+      {
+        "q": "¿Ruma guarda mi dinero?",
+        "a": "No. Tus dólares están en tu propia billetera y solo tú los controlas. Ruma no recibe depósitos."
+      },
+      {
+        "q": "¿Ofrecen intereses, rendimientos o inversiones?",
+        "a": "No. Ruma no ofrece intereses, rendimientos ni inversiones de ningún tipo."
+      },
+      {
+        "q": "¿Cuánto debería usar durante la Beta?",
+        "a": "Te recomendamos empezar con montos pequeños mientras dure la Beta."
+      }
+    ]
+  },
+  "final": {
+    "heading": "Prueba la Beta de Ruma",
+    "text": "Funciona en tu navegador. Empieza con montos pequeños y cuéntanos qué mejorar.",
+    "cta": "Probar la beta"
+  },
+  "simplicity": {
+    "heading": "Usar dólares digitales debería ser simple",
+    "text": "Eso buscamos en Ruma: que cualquiera pueda usar activos digitales con la misma facilidad que su app de siempre, sin tener que saber de cripto."
+  },
+  "legal": {
+    "back": "Volver al inicio"
   }
 }

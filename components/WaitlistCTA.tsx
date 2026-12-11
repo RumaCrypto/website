@@ -29,7 +29,7 @@ export default function WaitlistCTA({ lang }: { lang: string }) {
   return (
     <section id="novedades" aria-labelledby="news-title" className="section">
       <div className="frame">
-        <div className="panel panel--blue news">
+        <div className="news">
           <div className="news__copy">
             <h2 id="news-title" data-reveal className="h2">
               {t("heading")}
