@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export type ShotName = "login" | "deposit" | "send" | "home";
+export type ShotName = "welcome" | "login" | "deposit" | "send" | "home";
 
 /**
  * The captures have no status bar, so the phone's notch would sit on the
@@ -8,6 +8,7 @@ export type ShotName = "login" | "deposit" | "send" | "home";
  * edge, which reads as the status bar and pushes the screen below the notch.
  */
 const TOP_EDGE: Record<ShotName, string> = {
+  welcome: "#eaf0fe",
   login: "#fafafa",
   deposit: "#fafafa",
   // the send sheet opens over a dimmed, blurred home screen
@@ -16,7 +17,7 @@ const TOP_EDGE: Record<ShotName, string> = {
 };
 
 const EXT: Partial<Record<ShotName, string>> = { home: "jpeg" };
-const SIZE: Partial<Record<ShotName, [number, number]>> = { home: [738, 1600] };
+const SIZE: Partial<Record<ShotName, [number, number]>> = { home: [738, 1600], welcome: [750, 1624] };
 
 /** A real screen of the Ruma app, captured in the page's language. */
 export default function AppShot({ name, lang, priority = false }: { name: ShotName; lang: string; priority?: boolean }) {

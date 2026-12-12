@@ -29,7 +29,7 @@ export default function FinalCta({ lang }: { lang: string }) {
           <div className="final__visual">
             <img src="/stickers/rumi.svg" alt="" width={168} height={210} loading="lazy" className="final__rumi" />
             <Phone className="final__phone">
-              <AppShot name="home" lang={lang} />
+              <AppShot name="login" lang={lang} />
             </Phone>
           </div>
         </div>
