@@ -47,21 +47,20 @@ const PlusIcon = (
 );
 
 /**
- * Where dollars can come from, as a loose cluster of pills. Exchanges and
- * wallets are named, not drawn: each gets a plain initial in a colour of
- * its own rather than an imitation of its logo.
+ * Where dollars can come from, as a loose cluster of pills. Each exchange
+ * or wallet carries its own logo, unaltered, from public/sources.
  */
 function sourceList(labels: SourceLabels) {
-  const mark = (letter: string, bg: string, fg = "#ffffff") => (
-    <span aria-hidden="true" className="source-pill__mark" style={{ backgroundColor: bg, color: fg }}>
-      {letter}
+  const logo = (name: string) => (
+    <span aria-hidden="true" className="source-pill__icon source-pill__icon--plain">
+      <img src={`/sources/${name}.svg`} alt="" width={28} height={28} className="source-pill__logo" />
     </span>
   );
   return [
     { key: "p2p", label: "P2P", icon: <span aria-hidden="true" className="source-pill__icon">{P2PIcon}</span> },
-    { key: "binance", label: "Binance", icon: mark("B", "#1e2026", "#f3ba2f") },
-    { key: "coinbase", label: "Coinbase", icon: mark("C", "#0052ff") },
-    { key: "metamask", label: "MetaMask", icon: mark("M", "#f6851b") },
+    { key: "binance", label: "Binance", icon: logo("binance") },
+    { key: "coinbase", label: "Coinbase", icon: logo("coinbase") },
+    { key: "metamask", label: "MetaMask", icon: logo("metamask") },
     { key: "wallet", label: labels.wallet, icon: <span aria-hidden="true" className="source-pill__icon">{WalletIcon}</span> },
     { key: "more", label: labels.more, icon: <span aria-hidden="true" className="source-pill__icon source-pill__icon--plain">{PlusIcon}</span> },
   ];
