@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export type ShotName = "welcome" | "login" | "add-money" | "send" | "home";
+export type ShotName = "welcome" | "login" | "add-money" | "send" | "app-home";
 
 /**
  * The captures have no status bar, so the phone's notch would sit on the
@@ -13,11 +13,10 @@ const TOP_EDGE: Record<ShotName, string> = {
   "add-money": "#fafafa",
   // the send sheet opens over a dimmed, blurred home screen
   send: "#999999",
-  home: "#fafafa",
+  "app-home": "#fafafa",
 };
 
-const EXT: Partial<Record<ShotName, string>> = { home: "jpeg" };
-const SIZE: Partial<Record<ShotName, [number, number]>> = { home: [738, 1600], welcome: [750, 1624] };
+const SIZE: Partial<Record<ShotName, [number, number]>> = { "app-home": [858, 1856], welcome: [750, 1624] };
 
 /** A real screen of the Ruma app, captured in the page's language. */
 export default function AppShot({ name, lang, priority = false }: { name: ShotName; lang: string; priority?: boolean }) {
@@ -25,7 +24,7 @@ export default function AppShot({ name, lang, priority = false }: { name: ShotNa
   return (
     <div className="shot" style={{ backgroundColor: TOP_EDGE[name] }}>
       <Image
-        src={`/screens/${name}-${lang}.${EXT[name] ?? "jpg"}`}
+        src={`/screens/${name}-${lang}.jpg`}
         alt=""
         width={width}
         height={height}

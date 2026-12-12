@@ -469,9 +469,9 @@ p {
 
 @media (min-width: 900px) {
   .toast {
-    /* over the screen's illustration, never over its words */
+    /* over the activity list, never over the balance */
     position: absolute;
-    top: 30%;
+    bottom: 17%;
     left: -28px;
     margin-top: 0;
   }

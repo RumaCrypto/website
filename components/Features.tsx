@@ -61,7 +61,7 @@ function sourceList(labels: SourceLabels) {
     { key: "binance", label: "Binance", icon: logo("binance") },
     { key: "coinbase", label: "Coinbase", icon: logo("coinbase") },
     { key: "metamask", label: "MetaMask", icon: logo("metamask") },
-    { key: "wallet", label: labels.wallet, icon: <span aria-hidden="true" className="source-pill__icon">{WalletIcon}</span> },
+    { key: "app-home", label: labels.wallet, icon: <span aria-hidden="true" className="source-pill__icon">{WalletIcon}</span> },
     { key: "more", label: labels.more, icon: <span aria-hidden="true" className="source-pill__icon source-pill__icon--plain">{PlusIcon}</span> },
   ];
 }
@@ -104,7 +104,7 @@ export default function Features({ lang }: { lang: string }) {
             </div>
             <div className="tile__visual">
               <Phone className="tile__phone">
-                <AppShot name="home" lang={lang} />
+                <AppShot name="app-home" lang={lang} />
               </Phone>
             </div>
           </article>
