@@ -76,11 +76,11 @@ export default function Hero({ lang }: { lang: string }) {
           </Phone>
 
           <div aria-hidden="true" className="toast">
-            <span className="toast__avatar">{(t("recipient") as string).charAt(0)}</span>
+            <span className="toast__avatar">{t("account_initial")}</span>
             <span className="toast__text">
-              <span className="toast__title">{t("sent_title")}</span>
+              <span className="toast__title">{t("done_title")}</span>
               <span key={rail.code} className="toast__sub">
-                {t("sent_to")} · {rail.method}
+                {t("done_account")} · {rail.method}
               </span>
             </span>
           </div>

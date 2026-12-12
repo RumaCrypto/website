@@ -1,10 +1,12 @@
 {
   "metadata": {
-    "title": "Ruma (Beta) — Envie dólares pro app da sua família",
-    "description": "Ruma está em Beta. Envie dólares da sua própria carteira direto pro PIX, Yape ou MercadoPago da sua família. Ruma não guarda seu dinheiro."
+    "title": "Ruma: seus dólares digitais, sempre nas suas mãos",
+    "description": "Compre e guarde dólares digitais na sua própria carteira e passe pra sua moeda local quando quiser. A Ruma não guarda seu dinheiro. Teste a beta.",
+    "terms_description": "Condições de uso da Ruma: como funcionam as operações, taxas, riscos e suas responsabilidades.",
+    "privacy_description": "Quais dados pessoais a Ruma usa, com quem são compartilhados, por quanto tempo e como exercer seus direitos."
   },
   "nav": {
-    "send": "Envios",
+    "local": "Moeda local",
     "people": "Pessoa a pessoa",
     "how": "Como começar",
     "open_app": "Testar a beta",
@@ -12,14 +14,14 @@
     "beta": "O que é a Beta"
   },
   "hero": {
-    "line_1": "Envie dólares",
-    "line_2": "pra sua família",
-    "lead": "Cai direto no PIX, Yape ou MercadoPago deles, mesmo que não tenham Ruma.",
+    "line_1": "Seus dólares digitais,",
+    "line_2": "sempre nas suas mãos",
+    "lead": "Compre, guarde e passe pra sua moeda local a partir da sua própria carteira.",
     "cta": "Testar a beta",
     "cta_note": "Funciona no seu navegador. Nada pra instalar.",
-    "recipient": "Mãe",
-    "sent_title": "Enviado!",
-    "sent_to": "Mãe",
+    "account_initial": "V",
+    "done_title": "Pronto!",
+    "done_account": "Sua conta",
     "beta_tag": "Beta",
     "beta_text": "Versão de teste: pode ter erros"
   },
@@ -71,15 +73,15 @@
         "body": "Você compra com seu banco e eles ficam na sua própria carteira, não com a Ruma."
       },
       {
-        "title": "Envie",
-        "body": "Direto pro app da sua família, na moeda dela."
+        "title": "Passe pra sua moeda local",
+        "body": "Você recebe em uma conta no seu nome."
       }
     ],
     "chips": [
       "app.ruma.live",
       "Conta criada",
       "+ US$ 100",
-      "Enviado!"
+      "Pronto!"
     ],
     "steps_label": "Passos pra começar"
   },
@@ -142,19 +144,19 @@
   },
   "features": {
     "heading": "Benefícios",
-    "send": {
-      "title": "Envie pro app da sua família",
-      "body": "Você envia dólares e eles recebem na moeda deles, no app que já usam."
+    "local": {
+      "title": "Passe pra sua moeda local",
+      "body": "Receba em uma conta no seu nome, no app que você já usa."
     },
     "people": {
       "title": "De pessoa pra pessoa",
       "body": "Seus dólares ficam bloqueados em um contrato inteligente até a moeda local ser paga. Eles nunca passam pela Ruma.",
       "alt": "Dois Rumis batendo as mãos",
-      "label": "Como seu envio chega",
+      "label": "Como seus dólares viram moeda local",
       "steps": [
-        "Você envia",
+        "Você confirma",
         "Um provedor P2P paga",
-        "Sua família recebe"
+        "Você recebe na sua conta"
       ]
     },
     "custody": {

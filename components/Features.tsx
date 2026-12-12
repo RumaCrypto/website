@@ -69,12 +69,12 @@ function sourceList(labels: SourceLabels) {
 
 /**
  * Benefits as a bento: a real screen peeking from the first large tile, how
- * a transfer travels person to person in the second, then where money comes
+ * dollars become local currency person to person in the second, then where money comes
  * from, self-custody, and the chain Ruma runs on.
  */
 export default function Features({ lang }: { lang: string }) {
   const t = useTranslations("features");
-  const send = t("send") as Tile;
+  const local = t("local") as Tile;
   const people = t("people") as PeopleTile;
   const custody = t("custody") as Tile;
   const deposit = t("deposit") as Tile;
@@ -82,7 +82,7 @@ export default function Features({ lang }: { lang: string }) {
   const sources = sourceList(t("deposit_sources") as SourceLabels);
 
   return (
-    <section id="envios" aria-labelledby="features-title" className="section">
+    <section id="moneda-local" aria-labelledby="features-title" className="section">
       <div className="frame">
         <div className="section-head section-head--center">
           <h2 id="features-title" data-reveal className="h2 h2--xl">
@@ -93,8 +93,8 @@ export default function Features({ lang }: { lang: string }) {
         <div className="bento">
           <article data-reveal className="tile tile--large">
             <div className="tile__copy">
-              <h3 className="tile__title">{send.title}</h3>
-              <p className="tile__body">{send.body}</p>
+              <h3 className="tile__title">{local.title}</h3>
+              <p className="tile__body">{local.body}</p>
               <ul className="chips">
                 {METHODS.map((m) => (
                   <li key={m} className="chip">
@@ -103,7 +103,6 @@ export default function Features({ lang }: { lang: string }) {
                 ))}
               </ul>
             </div>
-            {/* the home screen's "send to" row, not the send sheet, which lists countries */}
             <div className="tile__visual">
               <Phone className="tile__phone">
                 <AppShot name="home" lang={lang} />

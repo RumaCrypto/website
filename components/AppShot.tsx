@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export type ShotName = "onboarding" | "login" | "deposit" | "send" | "home";
+export type ShotName = "login" | "deposit" | "send" | "home";
 
 /**
  * The captures have no status bar, so the phone's notch would sit on the
@@ -8,7 +8,6 @@ export type ShotName = "onboarding" | "login" | "deposit" | "send" | "home";
  * edge, which reads as the status bar and pushes the screen below the notch.
  */
 const TOP_EDGE: Record<ShotName, string> = {
-  onboarding: "#eaf0fe",
   login: "#fafafa",
   deposit: "#fafafa",
   // the send sheet opens over a dimmed, blurred home screen

@@ -11,7 +11,7 @@ export default function Navbar({ lang }: { lang: string }) {
   const t = useTranslations("nav");
 
   const navLinks = [
-    { label: t("send"), href: `/${lang}#envios` },
+    { label: t("local"), href: `/${lang}#moneda-local` },
     { label: t("people"), href: `/${lang}#personas` },
     { label: t("how"), href: `/${lang}#empezar` },
     { label: t("beta"), href: `/${lang}#beta` },

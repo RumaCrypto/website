@@ -746,7 +746,7 @@ p {
   }
 }
 
-/* How a transfer travels: the sticker over halftone dots that swell towards
+/* How dollars become local currency: the sticker over halftone dots that swell towards
    the corners, with the three steps as floating pills. */
 .tile--people {
   background-image: linear-gradient(180deg, #ffffff 20%, #d5e2ff 100%);

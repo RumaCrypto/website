@@ -12,8 +12,8 @@ interface Step {
 }
 
 /** The real app screen behind each step, in order. */
-// The send sheet lists countries by name, so the last step shows the home screen
-const SHOTS: ShotName[] = ["onboarding", "login", "deposit", "home"];
+// The first and last steps both show the home screen
+const SHOTS: ShotName[] = ["home", "login", "deposit", "home"];
 
 /**
  * One phone plays the sign-up flow while the list of steps works as its
@@ -97,7 +97,7 @@ export default function HowItWorks({ lang }: { lang: string }) {
         <div data-reveal className="player__stage">
           <Phone className="player__phone">
             {SHOTS.map((shot, i) => (
-              <div key={shot} className={`player__screen ${i === active ? "is-active" : ""}`}>
+              <div key={i} className={`player__screen ${i === active ? "is-active" : ""}`}>
                 <AppShot name={shot} lang={lang} />
               </div>
             ))}
