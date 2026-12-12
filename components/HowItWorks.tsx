@@ -12,7 +12,7 @@ interface Step {
 }
 
 /** The real app screen behind each step, in order. */
-const SHOTS: ShotName[] = ["onboarding", "login", "deposit", "send"];
+const SHOTS: ShotName[] = ["welcome", "login", "add-money", "app-home"];
 
 /**
  * One phone plays the sign-up flow while the list of steps works as its
@@ -51,7 +51,7 @@ export default function HowItWorks({ lang }: { lang: string }) {
     >
       <div className="frame player">
         <div className="player__list">
-          <h2 id="how-title" data-reveal className="h2">
+          <h2 id="how-title" data-reveal className="h2 h2--xl">
             {t("heading")}
           </h2>
 
@@ -73,7 +73,10 @@ export default function HowItWorks({ lang }: { lang: string }) {
                   onFocus={() => setHeld(true)}
                   onBlur={() => setHeld(false)}
                 >
-                  <span className="player__title">{step.title}</span>
+                  <span className="player__title">
+                    <span className="player__num">{String(i + 1).padStart(2, "0")}</span>
+                    {step.title}
+                  </span>
                   <span className="player__body">
                     <span>{step.body}</span>
                   </span>
@@ -93,7 +96,7 @@ export default function HowItWorks({ lang }: { lang: string }) {
         <div data-reveal className="player__stage">
           <Phone className="player__phone">
             {SHOTS.map((shot, i) => (
-              <div key={shot} className={`player__screen ${i === active ? "is-active" : ""}`}>
+              <div key={i} className={`player__screen ${i === active ? "is-active" : ""}`}>
                 <AppShot name={shot} lang={lang} />
               </div>
             ))}

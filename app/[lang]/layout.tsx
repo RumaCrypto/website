@@ -6,6 +6,7 @@ import { TranslationsProvider } from "@/context/translations/TranslationsContext
 import SmoothScroll from "@/components/SmoothScroll";
 import BetaAndroidBanner from "@/components/BetaAndroidBanner";
 import { betaPromoEnabled } from "@/lib/betaFlag";
+import { siteUrl } from "@/lib/seo";
 
 export async function generateMetadata({
   params,
@@ -17,6 +18,7 @@ export async function generateMetadata({
   const dictionary = await getDictionary(lang);
 
   return {
+    metadataBase: new URL(siteUrl),
     title: dictionary.metadata.title,
     description: dictionary.metadata.description,
     other: {

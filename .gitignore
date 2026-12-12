@@ -3,3 +3,6 @@
 .next
 node_modules
 .vercel
+
+# Source legal documents (their text lives in lib/legal-docs)
+*.docx

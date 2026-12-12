@@ -7,10 +7,10 @@ import { appUrl } from "@/lib/appConfig";
 import { defaultRailIndex, useRails } from "@/lib/rails";
 import Phone from "@/components/Phone";
 import AppShot from "@/components/AppShot";
-import Flag from "@/components/Flag";
 
 const CYCLE_MS = 2800;
 
+/** Words on the left, the app standing upright on the right. */
 export default function Hero({ lang }: { lang: string }) {
   const t = useTranslations("hero");
   const rails = useRails();
@@ -28,7 +28,7 @@ export default function Hero({ lang }: { lang: string }) {
     return () => io.disconnect();
   }, []);
 
-  // The note beside the phone cycles through where money can land
+  // The note beside the phone cycles through the apps money can land in
   useEffect(() => {
     if (reduce || !onScreen) return;
     const id = setInterval(() => {
@@ -43,6 +43,10 @@ export default function Hero({ lang }: { lang: string }) {
     <section ref={sectionRef} aria-labelledby="hero-title" className="hero">
       <div className="frame hero__inner">
         <div className="hero__copy">
+          <p data-load style={{ "--d": "80ms" } as CSSProperties} className="beta-pill">
+            <span className="beta-pill__tag">{t("beta_tag")}</span>
+            {t("beta_text")}
+          </p>
           <h1 id="hero-title" className="lines hero__title">
             <span className="line">
               <span data-line style={{ "--i": 0 } as CSSProperties}>
@@ -68,28 +72,15 @@ export default function Hero({ lang }: { lang: string }) {
 
         <div data-load style={{ "--d": "300ms" } as CSSProperties} className="hero__visual">
           <Phone className="phone--hero">
-            <AppShot name="homepage" lang={lang} priority />
+            <AppShot name="app-home" lang={lang} priority />
           </Phone>
 
-          {/* Where money can land: every country Ruma pays out in */}
-          <div aria-hidden="true" className="hero__reach">
-            <span className="hero__flags">
-              {rails.map((r) => (
-                <Flag key={r.code} code={r.code} />
-              ))}
-            </span>
-            {(t("countries") as string).replace("{n}", String(rails.length))}
-          </div>
-
           <div aria-hidden="true" className="toast">
-            <span className="toast__avatar">
-              {(t("recipient") as string).charAt(0)}
-              <Flag key={rail.code} code={rail.code} className="toast__flag" />
-            </span>
+            <span className="toast__avatar">{t("account_initial")}</span>
             <span className="toast__text">
-              <span className="toast__title">{t("sent_title")}</span>
+              <span className="toast__title">{t("done_title")}</span>
               <span key={rail.code} className="toast__sub">
-                {t("sent_to")} · {rail.method}
+                {t("done_account")} · {rail.method}
               </span>
             </span>
           </div>
