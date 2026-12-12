@@ -1,11 +1,11 @@
 {
   "metadata": {
     "title": "Ruma (Beta) — Envie dólares pro app da sua família",
-    "description": "Ruma está em Beta. Envie dólares da sua própria carteira direto pro PIX, Yape ou MercadoPago da sua família, e pague com QR. Ruma não guarda seu dinheiro."
+    "description": "Ruma está em Beta. Envie dólares da sua própria carteira direto pro PIX, Yape ou MercadoPago da sua família. Ruma não guarda seu dinheiro."
   },
   "nav": {
     "send": "Envios",
-    "qr": "Pagamentos QR",
+    "people": "Pessoa a pessoa",
     "how": "Como começar",
     "open_app": "Testar a beta",
     "home": "Ruma, início",
@@ -71,8 +71,8 @@
         "body": "Você compra com seu banco e eles ficam na sua própria carteira, não com a Ruma."
       },
       {
-        "title": "Envie ou pague",
-        "body": "Pro app da sua família, ou um QR na loja."
+        "title": "Envie",
+        "body": "Direto pro app da sua família, na moeda dela."
       }
     ],
     "chips": [
@@ -146,21 +146,21 @@
       "title": "Envie pro app da sua família",
       "body": "Você envia dólares e eles recebem na moeda deles, no app que já usam."
     },
-    "qr": {
-      "title": "Pague com QR na loja",
-      "body": "Escaneie o código e pague com os dólares da sua carteira."
+    "people": {
+      "title": "De pessoa pra pessoa",
+      "body": "Seus dólares ficam bloqueados em um contrato inteligente até a moeda local ser paga. Eles nunca passam pela Ruma.",
+      "alt": "Dois Rumis batendo as mãos",
+      "label": "Como seu envio chega",
+      "steps": [
+        "Você envia",
+        "Um provedor P2P paga",
+        "Sua família recebe"
+      ]
     },
     "custody": {
       "title": "Não custodial",
       "body": "Suas chaves, seu dinheiro. Sua carteira é sua e só você controla: a Ruma não guarda seus fundos."
     },
-    "qr_methods": [
-      "PIX",
-      "MercadoPago",
-      "DeUna",
-      "Yape",
-      "QR Simple"
-    ],
     "deposit": {
       "title": "Deposite de",
       "body": "Coloque dólares na sua carteira a partir de uma exchange, P2P ou qualquer carteira."

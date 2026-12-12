@@ -746,6 +746,87 @@ p {
   }
 }
 
+/* How a transfer travels: the sticker over halftone dots that swell towards
+   the corners, with the three steps as floating pills. */
+.tile--people {
+  background-image: linear-gradient(180deg, #ffffff 20%, #d5e2ff 100%);
+}
+
+.tile--people::before,
+.tile--people::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-size: 18px 18px;
+  pointer-events: none;
+}
+
+.tile--people::before {
+  background-image: radial-gradient(rgba(0, 87, 255, 0.16) 2px, transparent 2.5px);
+  -webkit-mask-image: linear-gradient(180deg, transparent 35%, #000 75%);
+  mask-image: linear-gradient(180deg, transparent 35%, #000 75%);
+}
+
+.tile--people::after {
+  background-image: radial-gradient(rgba(0, 87, 255, 0.2) 4.5px, transparent 5px);
+  -webkit-mask-image: radial-gradient(70% 60% at 100% 100%, #000 10%, transparent 100%);
+  mask-image: radial-gradient(70% 60% at 100% 100%, #000 10%, transparent 100%);
+}
+
+.tile--people .tile__copy,
+.people {
+  position: relative;
+  z-index: 1;
+}
+
+.people {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px 20px 32px;
+}
+
+.people__sticker {
+  width: auto;
+  max-width: 100%;
+  height: clamp(250px, 24vw, 330px);
+  margin-block: auto;
+}
+
+.people__steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.people__step {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 18px 7px 7px;
+  border-radius: 999px;
+  background-color: #ffffff;
+  font-family: "Garet Heavy", system-ui, sans-serif;
+  font-size: 14px;
+  box-shadow: 0 1px 2px rgba(11, 18, 32, 0.05), 0 12px 28px -14px rgba(11, 18, 32, 0.28);
+}
+
+.people__num {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  flex: none;
+  place-items: center;
+  border-radius: 50%;
+  background-color: var(--accent);
+  color: #ffffff;
+  font-size: 13px;
+}
+
 .tile__icon {
   display: grid;
   width: 52px;
@@ -1450,6 +1531,7 @@ p {
 }
 
 .final__visual {
+  position: relative;
   display: flex;
   height: 380px;
   justify-content: center;
@@ -1464,6 +1546,16 @@ p {
     min-height: 460px;
     padding-top: 64px;
   }
+}
+
+/* Rumi stands in front of the phone, feet on the banner's edge */
+.final__rumi {
+  position: absolute;
+  bottom: 16px;
+  left: 12px;
+  z-index: 3;
+  width: auto;
+  height: clamp(130px, 18vw, 240px);
 }
 
 .final__phone {

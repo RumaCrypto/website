@@ -1,11 +1,11 @@
 {
   "metadata": {
     "title": "Ruma (Beta) — Envía dólares a la app de tu familia",
-    "description": "Ruma está en Beta. Envía dólares desde tu propia billetera directo al Yape, PIX o MercadoPago de tu familia, y paga con QR. Ruma no guarda tu dinero."
+    "description": "Ruma está en Beta. Envía dólares desde tu propia billetera directo al Yape, PIX o MercadoPago de tu familia. Ruma no guarda tu dinero."
   },
   "nav": {
     "send": "Envíos",
-    "qr": "Pagos QR",
+    "people": "Persona a persona",
     "how": "Cómo empezar",
     "open_app": "Probar la beta",
     "home": "Ruma, inicio",
@@ -71,8 +71,8 @@
         "body": "Los compras con tu banco y quedan en tu propia billetera, no en Ruma."
       },
       {
-        "title": "Envía o paga",
-        "body": "A la app de tu familia, o un QR en la tienda."
+        "title": "Envía",
+        "body": "Directo a la app de tu familia, en su moneda."
       }
     ],
     "chips": [
@@ -146,21 +146,21 @@
       "title": "Envía a la app de tu familia",
       "body": "Tú envías dólares y ellos los reciben en su moneda, en la app que ya usan."
     },
-    "qr": {
-      "title": "Paga con QR en la tienda",
-      "body": "Escanea el código y paga con los dólares de tu billetera."
+    "people": {
+      "title": "Así llega tu envío",
+      "body": "Tus dólares quedan bloqueados en un contrato inteligente hasta que se paga la moneda local. Nunca pasan por Ruma.",
+      "alt": "Dos Rumis chocan las manos bajo el texto: De persona a persona",
+      "label": "Cómo llega tu envío",
+      "steps": [
+        "Tú envías",
+        "Un proveedor P2P paga",
+        "Tu familia recibe"
+      ]
     },
     "custody": {
       "title": "No custodial",
       "body": "Tus llaves, tu dinero. Tu billetera es tuya y solo tú la controlas: Ruma no guarda tus fondos."
     },
-    "qr_methods": [
-      "PIX",
-      "MercadoPago",
-      "DeUna",
-      "Yape",
-      "QR Simple"
-    ],
     "deposit": {
       "title": "Deposita desde",
       "body": "Carga dólares a tu billetera desde un exchange, P2P o cualquier wallet."

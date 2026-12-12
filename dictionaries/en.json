@@ -1,11 +1,11 @@
 {
   "metadata": {
     "title": "Ruma (Beta) — Send dollars to your family's app",
-    "description": "Ruma is in Beta. Send dollars from your own wallet straight to your family's Yape, PIX or MercadoPago, and pay with QR. Ruma never holds your money."
+    "description": "Ruma is in Beta. Send dollars from your own wallet straight to your family's Yape, PIX or MercadoPago. Ruma never holds your money."
   },
   "nav": {
     "send": "Sending",
-    "qr": "QR payments",
+    "people": "Person to person",
     "how": "Get started",
     "open_app": "Try the beta",
     "home": "Ruma, home",
@@ -71,8 +71,8 @@
         "body": "You buy them with your bank and they stay in your own wallet, not with Ruma."
       },
       {
-        "title": "Send or pay",
-        "body": "To your family’s app, or a QR at the shop."
+        "title": "Send",
+        "body": "Straight to your family’s app, in their currency."
       }
     ],
     "chips": [
@@ -146,21 +146,21 @@
       "title": "Send to your family’s app",
       "body": "You send dollars and they receive them in their currency, in the app they already use."
     },
-    "qr": {
-      "title": "Pay with QR at the shop",
-      "body": "Scan the code and pay with the dollars in your wallet."
+    "people": {
+      "title": "Person to person",
+      "body": "Your dollars stay locked in a smart contract until the local currency is paid. They never pass through Ruma.",
+      "alt": "Two Rumis giving each other a high five",
+      "label": "How your transfer arrives",
+      "steps": [
+        "You send",
+        "A P2P provider pays",
+        "Your family receives"
+      ]
     },
     "custody": {
       "title": "Non-custodial",
       "body": "Your keys, your money. Your wallet is yours and only you control it: Ruma doesn’t hold your funds."
     },
-    "qr_methods": [
-      "PIX",
-      "MercadoPago",
-      "DeUna",
-      "Yape",
-      "QR Simple"
-    ],
     "deposit": {
       "title": "Deposit from",
       "body": "Add dollars to your wallet from an exchange, P2P or any wallet."

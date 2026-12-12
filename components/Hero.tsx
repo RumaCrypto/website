@@ -72,7 +72,7 @@ export default function Hero({ lang }: { lang: string }) {
 
         <div data-load style={{ "--d": "300ms" } as CSSProperties} className="hero__visual">
           <Phone className="phone--hero">
-            <AppShot name="homepage" lang={lang} priority />
+            <AppShot name="home" lang={lang} priority />
           </Phone>
 
           <div aria-hidden="true" className="toast">

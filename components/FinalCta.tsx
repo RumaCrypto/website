@@ -1,5 +1,6 @@
 "use client";
 
+/* eslint-disable @next/next/no-img-element */
 import { CSSProperties } from "react";
 import { useTranslations } from "@/context/translations/TranslationsContext";
 import { appUrl } from "@/lib/appConfig";
@@ -26,8 +27,9 @@ export default function FinalCta({ lang }: { lang: string }) {
             </a>
           </div>
           <div className="final__visual">
+            <img src="/stickers/rumi.svg" alt="" width={168} height={210} loading="lazy" className="final__rumi" />
             <Phone className="final__phone">
-              <AppShot name="homepage" lang={lang} />
+              <AppShot name="home" lang={lang} />
             </Phone>
           </div>
         </div>

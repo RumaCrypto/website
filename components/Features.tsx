@@ -12,6 +12,12 @@ interface Tile {
   body: string;
 }
 
+interface PeopleTile extends Tile {
+  alt: string;
+  label: string;
+  steps: string[];
+}
+
 interface SourceLabels {
   wallet: string;
   more: string;
@@ -62,18 +68,17 @@ function sourceList(labels: SourceLabels) {
 }
 
 /**
- * Benefits as a bento: two large tiles with a real screen peeking from
- * their bottom edge, then self-custody, where money comes from, and the
- * chain Ruma runs on.
+ * Benefits as a bento: a real screen peeking from the first large tile, how
+ * a transfer travels person to person in the second, then where money comes
+ * from, self-custody, and the chain Ruma runs on.
  */
 export default function Features({ lang }: { lang: string }) {
   const t = useTranslations("features");
   const send = t("send") as Tile;
-  const qr = t("qr") as Tile;
+  const people = t("people") as PeopleTile;
   const custody = t("custody") as Tile;
   const deposit = t("deposit") as Tile;
   const base = t("base") as Tile;
-  const qrMethods = t("qr_methods") as string[];
   const sources = sourceList(t("deposit_sources") as SourceLabels);
 
   return (
@@ -101,27 +106,36 @@ export default function Features({ lang }: { lang: string }) {
             {/* the home screen's "send to" row, not the send sheet, which lists countries */}
             <div className="tile__visual">
               <Phone className="tile__phone">
-                <AppShot name="homepage" lang={lang} />
+                <AppShot name="home" lang={lang} />
               </Phone>
             </div>
           </article>
 
-          <article id="qr" data-reveal style={{ "--i": 1 } as CSSProperties} className="tile tile--large">
+          <article id="personas" data-reveal style={{ "--i": 1 } as CSSProperties} className="tile tile--large tile--people">
             <div className="tile__copy">
-              <h3 className="tile__title">{qr.title}</h3>
-              <p className="tile__body">{qr.body}</p>
-              <ul className="chips">
-                {qrMethods.map((m) => (
-                  <li key={m} className="chip">
-                    {m}
+              <h3 className="tile__title">{people.title}</h3>
+              <p className="tile__body">{people.body}</p>
+            </div>
+            <div className="people">
+              {/* the lettering on the full sticker is in Spanish */}
+              <img
+                src={lang === "es" ? "/stickers/persona-a-persona.svg" : "/stickers/rumis.svg"}
+                alt={people.alt}
+                width={217}
+                height={lang === "es" ? 226 : 156}
+                loading="lazy"
+                className="people__sticker"
+              />
+              <ol aria-label={people.label} className="people__steps">
+                {people.steps.map((step, i) => (
+                  <li key={step} className="people__step">
+                    <span aria-hidden="true" className="people__num">
+                      {i + 1}
+                    </span>
+                    {step}
                   </li>
                 ))}
-              </ul>
-            </div>
-            <div className="tile__visual">
-              <Phone className="tile__phone">
-                <AppShot name="onboarding-qr" lang={lang} />
-              </Phone>
+              </ol>
             </div>
           </article>
 

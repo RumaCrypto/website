@@ -12,7 +12,7 @@ export default function Navbar({ lang }: { lang: string }) {
 
   const navLinks = [
     { label: t("send"), href: `/${lang}#envios` },
-    { label: t("qr"), href: `/${lang}#qr` },
+    { label: t("people"), href: `/${lang}#personas` },
     { label: t("how"), href: `/${lang}#empezar` },
     { label: t("beta"), href: `/${lang}#beta` },
   ];

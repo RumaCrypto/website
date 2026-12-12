@@ -13,7 +13,7 @@ interface Step {
 
 /** The real app screen behind each step, in order. */
 // The send sheet lists countries by name, so the last step shows the home screen
-const SHOTS: ShotName[] = ["onboarding", "login", "deposit", "homepage"];
+const SHOTS: ShotName[] = ["onboarding", "login", "deposit", "home"];
 
 /**
  * One phone plays the sign-up flow while the list of steps works as its
