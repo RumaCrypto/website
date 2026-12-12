@@ -12,7 +12,7 @@ interface Step {
 }
 
 /** The real app screen behind each step, in order. */
-const SHOTS: ShotName[] = ["welcome", "login", "deposit", "home"];
+const SHOTS: ShotName[] = ["welcome", "login", "add-money", "home"];
 
 /**
  * One phone plays the sign-up flow while the list of steps works as its

@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export type ShotName = "welcome" | "login" | "deposit" | "send" | "home";
+export type ShotName = "welcome" | "login" | "add-money" | "send" | "home";
 
 /**
  * The captures have no status bar, so the phone's notch would sit on the
@@ -10,7 +10,7 @@ export type ShotName = "welcome" | "login" | "deposit" | "send" | "home";
 const TOP_EDGE: Record<ShotName, string> = {
   welcome: "#eaf0fe",
   login: "#fafafa",
-  deposit: "#fafafa",
+  "add-money": "#fafafa",
   // the send sheet opens over a dimmed, blurred home screen
   send: "#999999",
   home: "#fafafa",
