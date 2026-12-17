@@ -57,10 +57,10 @@ export default async function HomePage({
       <Navbar lang={lang} />
       <main>
         <Hero lang={lang} />
-        <Partners />
         <Simplicity />
         <Features lang={lang} />
         <HowItWorks lang={lang} />
+        <Partners />
         <BetaFaq />
         <WaitlistCTA lang={lang} />
         <FinalCta lang={lang} />

@@ -19,7 +19,7 @@ export default function Partners() {
   const t = useTranslations("partners");
 
   return (
-    <section aria-labelledby="partners-title" className="partners">
+    <section aria-labelledby="partners-title" className="section partners">
       <h2 id="partners-title" className="partners__lead">
         {t("lead")}
       </h2>
