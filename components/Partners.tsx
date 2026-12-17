@@ -8,6 +8,7 @@ const partners = [
   { name: "P2P.ME", src: "/partners/p2pme.svg", width: 150, height: 40 },
   { name: "Base", src: "/partners/base.svg", width: 150, height: 40 },
   { name: "Reclaim Protocol", src: "/partners/reclaim.png", width: 180, height: 40 },
+  { name: "Aurora Intents", src: "/partners/aurora.svg", width: 334, height: 40 },
 ];
 
 /**
