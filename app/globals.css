@@ -348,6 +348,7 @@ p {
 .hero__inner {
   position: relative;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
   gap: 56px;
 }
@@ -366,11 +367,29 @@ p {
   letter-spacing: -0.035em;
 }
 
-.hero__title .line {
-  white-space: nowrap;
+/* On narrow screens the hero copy is centred above the phone */
+@media (max-width: 899px) {
+  .hero__copy {
+    text-align: center;
+  }
+
+  .hero__lead,
+  .hero__note {
+    margin-inline: auto;
+  }
+
+  .hero__cta {
+    flex-direction: column;
+    justify-content: center;
+  }
 }
 
+/* Wide screens keep each authored line whole; on narrow ones it may wrap */
 @media (min-width: 900px) {
+  .hero__title .line {
+    white-space: nowrap;
+  }
+
   .hero__title {
     font-size: clamp(56px, 5.6vw, 84px);
   }
@@ -978,7 +997,6 @@ p {
   padding: clamp(56px, 8vw, 112px) clamp(24px, 5vw, 72px);
   border-radius: var(--radius-card);
   background-color: #ffffff;
-  background-image: url("/patterns/chakana.svg");
   background-size: 56px 56px;
   text-align: center;
 }
