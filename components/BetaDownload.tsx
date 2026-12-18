@@ -69,15 +69,15 @@ export default function BetaDownload({
           initial={{ opacity: 0, y: 32 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.1, ease: easing }}
-          className="relative rounded-3xl border border-border bg-surface p-8 md:p-12 overflow-hidden"
+          className="relative rounded-lg border border-border bg-surface p-8 md:p-12 overflow-hidden"
         >
           <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[500px] h-[300px] bg-accent opacity-[0.1] blur-[80px] pointer-events-none rounded-full" />
 
           <div className="relative flex flex-col items-center text-center">
             {/* App icon / logo */}
             <div className="relative mb-6">
-              <div className="absolute inset-0 bg-accent opacity-30 blur-2xl rounded-3xl" />
-              <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-background border border-border flex items-center justify-center shadow-2xl">
+              <div className="absolute inset-0 bg-accent opacity-30 blur-2xl rounded-lg" />
+              <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-lg bg-background border border-border flex items-center justify-center shadow-2xl">
                 <Image
                   src="/logo.svg"
                   alt="Ruma"
@@ -98,7 +98,7 @@ export default function BetaDownload({
             <a
               href={apkUrl}
               download
-              className="group inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-accent hover:bg-[#3a7cff] text-white font-medium text-base transition-all duration-200 shadow-lg shadow-accent/20 hover:shadow-accent/30 hover:-translate-y-0.5 w-full sm:w-auto"
+              className="group inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-lg bg-accent hover:bg-[#3a7cff] text-white font-medium text-base transition-all duration-200 shadow-lg shadow-accent/20 hover:shadow-accent/30 hover:-translate-y-0.5 w-full sm:w-auto"
             >
               <svg
                 viewBox="0 0 20 20"
@@ -150,7 +150,7 @@ export default function BetaDownload({
           initial={{ opacity: 0, y: 24 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.55, delay: 0.2, ease: easing }}
-          className="mt-6 rounded-2xl border border-amber-500/20 bg-amber-500/[0.04] p-6"
+          className="mt-6 rounded-lg border border-amber-500/20 bg-amber-500/[0.04] p-6"
         >
           <div className="flex gap-4">
             <div className="shrink-0 w-10 h-10 rounded-full bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-500">
@@ -187,7 +187,7 @@ export default function BetaDownload({
             {[1, 2, 3, 4].map((n) => (
               <div
                 key={n}
-                className="flex gap-4 p-5 rounded-2xl border border-border bg-surface/60"
+                className="flex gap-4 p-5 rounded-lg border border-border bg-surface/60"
               >
                 <span className="shrink-0 w-8 h-8 rounded-lg bg-accent/10 border border-accent/20 text-accent text-sm font-bold flex items-center justify-center">
                   {n}
@@ -205,7 +205,7 @@ export default function BetaDownload({
           initial={{ opacity: 0, y: 24 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.55, delay: 0.3, ease: easing }}
-          className="mt-6 rounded-2xl border border-border bg-surface p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"
+          className="mt-6 rounded-lg border border-border bg-surface p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"
         >
           <div>
             <div className="font-semibold text-text mb-1">
@@ -217,7 +217,7 @@ export default function BetaDownload({
             href={feedbackUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="shrink-0 px-5 py-2.5 rounded-xl border border-border bg-background hover:border-accent/40 hover:text-accent text-text text-sm font-medium transition-colors"
+            className="shrink-0 px-5 py-2.5 rounded-lg border border-border bg-background hover:border-accent/40 hover:text-accent text-text text-sm font-medium transition-colors"
           >
             {t("feedback_cta")}
           </a>

@@ -8,6 +8,7 @@ const partners = [
   { name: "P2P.ME", src: "/partners/p2pme.svg", width: 150, height: 40 },
   { name: "Base", src: "/partners/base.svg", width: 150, height: 40 },
   { name: "Reclaim Protocol", src: "/partners/reclaim.png", width: 180, height: 40 },
+  { name: "Aurora Intents", src: "/partners/aurora.svg", width: 334, height: 40 },
 ];
 
 /**
@@ -19,7 +20,7 @@ export default function Partners() {
   const t = useTranslations("partners");
 
   return (
-    <section aria-labelledby="partners-title" className="partners">
+    <section aria-labelledby="partners-title" className="section partners">
       <h2 id="partners-title" className="partners__lead">
         {t("lead")}
       </h2>
