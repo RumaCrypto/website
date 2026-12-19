@@ -1,14 +1,6 @@
 @import "tailwindcss";
 
 @font-face {
-  font-family: "Garet Book";
-  src: url("/fonts/garet.book.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
   font-family: "Garet Heavy";
   src: url("/fonts/garet.heavy.ttf") format("truetype");
   font-weight: normal;
@@ -25,7 +17,7 @@
  */
 
 @theme {
-  --font-sans: "Garet Book", system-ui, sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-display: "Garet Heavy", system-ui, sans-serif;
 
   --text-small: 14px;
@@ -105,9 +97,10 @@ html {
 body {
   background-color: var(--bg);
   color: var(--ink);
-  font-family: "Garet Book", system-ui, sans-serif;
+  font-family: var(--font-sans);
   font-size: 17px;
-  line-height: 1.55;
+  line-height: 1.47;
+  letter-spacing: -0.022em;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -118,7 +111,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: "Garet Heavy", system-ui, sans-serif;
+  font-family: var(--font-display);
   font-weight: normal;
   text-wrap: balance;
 }
@@ -171,6 +164,25 @@ p {
   line-height: 1.55;
 }
 
+/* SF tracking is size-specific: body sits at -0.022em (set on body);
+   small text opens up, lead-size text relaxes toward zero. */
+.hero__note,
+.toast__sub,
+.beta-pill,
+.badge,
+.people__step,
+.people__num,
+.chip,
+.footer__legal,
+.legal__table {
+  letter-spacing: -0.01em;
+}
+
+.lead {
+  line-height: 1.42;
+  letter-spacing: -0.012em;
+}
+
 .section-head {
   max-width: 760px;
   margin-bottom: 56px;
@@ -186,7 +198,8 @@ p {
   border-radius: 999px;
   background-color: var(--accent);
   color: #ffffff;
-  font-family: "Garet Heavy", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  font-weight: 600;
   font-size: 16px;
   white-space: nowrap;
   cursor: pointer;
@@ -400,7 +413,8 @@ p {
   margin-top: 24px;
   color: var(--muted);
   font-size: clamp(18px, 1.6vw, 22px);
-  line-height: 1.5;
+  line-height: 1.42;
+  letter-spacing: -0.012em;
 }
 
 .hero__cta {
@@ -493,7 +507,8 @@ p {
 }
 
 .toast__title {
-  font-family: "Garet Heavy", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  font-weight: 600;
   font-size: 15px;
 }
 
@@ -543,7 +558,8 @@ p {
   border-radius: 999px;
   background-color: var(--gold);
   color: var(--ink);
-  font-family: "Garet Heavy", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  font-weight: 600;
   font-size: 13px;
 }
 
@@ -562,9 +578,10 @@ p {
 
 .partners__lead {
   color: var(--muted);
-  font-family: "Garet Heavy", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  font-weight: 600;
   font-size: 13px;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
@@ -784,7 +801,8 @@ p {
   padding: 7px 18px 7px 7px;
   border-radius: 999px;
   background-color: #ffffff;
-  font-family: "Garet Heavy", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  font-weight: 600;
   font-size: 14px;
   box-shadow: 0 1px 2px rgba(11, 18, 32, 0.05), 0 12px 28px -14px rgba(11, 18, 32, 0.28);
 }
@@ -828,7 +846,8 @@ p {
   padding: 8px 16px;
   border-radius: 999px;
   background-color: var(--bg);
-  font-family: "Garet Heavy", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  font-weight: 600;
   font-size: 14px;
 }
 
@@ -939,7 +958,8 @@ p {
   padding: 10px 26px 10px 10px;
   border-radius: 999px;
   background-color: #ffffff;
-  font-family: "Garet Heavy", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  font-weight: 600;
   font-size: clamp(17px, 1.5vw, 21px);
   box-shadow: 0 1px 2px rgba(11, 18, 32, 0.05), 0 12px 28px -14px rgba(11, 18, 32, 0.28);
 }
@@ -1069,7 +1089,8 @@ p {
   display: flex;
   align-items: baseline;
   gap: 14px;
-  font-family: "Garet Heavy", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  font-weight: 600;
   font-size: 20px;
   line-height: 1.25;
 }
@@ -1226,7 +1247,8 @@ p {
   border-radius: 999px;
   background-color: #ffffff;
   color: var(--ink);
-  font-family: "Garet Heavy", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  font-weight: 600;
   font-size: 15px;
   box-shadow: var(--shadow-card-hover);
 }
@@ -1306,7 +1328,8 @@ p {
 
 .faq__feedback .link {
   color: var(--ink);
-  font-family: "Garet Heavy", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  font-weight: 600;
 }
 
 .faq__list {
@@ -1326,7 +1349,8 @@ p {
   justify-content: space-between;
   gap: 20px;
   padding: 22px 22px 22px 28px;
-  font-family: "Garet Heavy", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  font-weight: 600;
   font-size: 18px;
   line-height: 1.3;
   list-style: none;
@@ -1442,7 +1466,8 @@ p {
 }
 
 .news__done {
-  font-family: "Garet Heavy", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  font-weight: 600;
   font-size: 20px;
 }
 
@@ -1567,9 +1592,10 @@ p {
 .footer__heading {
   margin-bottom: 14px;
   color: var(--muted);
-  font-family: "Garet Heavy", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  font-weight: 600;
   font-size: 12px;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
@@ -1643,6 +1669,8 @@ p {
 
 .legal__subheading {
   margin-top: 28px;
+  font-family: var(--font-sans);
+  font-weight: 600;
   font-size: 17px;
   line-height: 1.35;
 }
@@ -1678,8 +1706,8 @@ p {
 .legal__table th {
   padding: 14px 16px;
   background-color: var(--bg);
-  font-family: "Garet Heavy", system-ui, sans-serif;
-  font-weight: normal;
+  font-family: var(--font-sans);
+  font-weight: 600;
   text-align: left;
 }
 
