@@ -650,31 +650,6 @@ p {
   margin-inline: auto;
 }
 
-/* The grid pins while its tiles fade in one by one, then lets go. The
-   padding is the scroll the tiles take to arrive. */
-.pinned {
-  padding-bottom: 10svh;
-}
-
-.pinned__stage {
-  position: sticky;
-  top: var(--pin-top, 0px);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .pinned {
-    padding-bottom: 0;
-  }
-  .pinned__stage {
-    position: static;
-  }
-  .pinned__stage,
-  .pinned__stage .tile {
-    opacity: 1 !important;
-    transform: none !important;
-  }
-}
-
 .bento {
   display: grid;
   gap: 16px;

@@ -1,8 +1,7 @@
 "use client";
 
 /* eslint-disable @next/next/no-img-element */
-import { ComponentProps, CSSProperties, useLayoutEffect, useRef } from "react";
-import { motion, MotionValue, useScroll, useTransform } from "motion/react";
+import { CSSProperties } from "react";
 import { useTranslations } from "@/context/translations/TranslationsContext";
 import { RAILS } from "@/lib/rails";
 import Phone from "@/components/Phone";
@@ -67,24 +66,8 @@ function sourceList(labels: SourceLabels) {
   ];
 }
 
-/** Tiles in the order they fade in. */
-const TILE_COUNT = 5;
-
-/**
- * A tile that fades into its place in the grid over its own slice of the
- * section's scroll, after the one before it.
- */
-function FadeTile({
-  progress,
-  index,
-  ...props
-}: ComponentProps<typeof motion.article> & { progress: MotionValue<number>; index: number }) {
-  const slice = 1 / TILE_COUNT;
-  const range = [index * slice, (index + 0.8) * slice];
-  const opacity = useTransform(progress, range, [0, 1]);
-  const y = useTransform(progress, range, [24, 0]);
-  return <motion.article {...props} style={{ ...(props.style as object), opacity, y }} />;
-}
+/** Stagger slot within a grid row: tiles that arrive together cascade briefly. */
+const slot = (i: number) => ({ "--i": i }) as CSSProperties;
 
 /**
  * Benefits as a bento: a real screen peeking from the first large tile, how
@@ -100,30 +83,9 @@ export default function Features({ lang }: { lang: string }) {
   const base = t("base") as Tile;
   const sources = sourceList(t("deposit_sources") as SourceLabels);
 
-  const track = useRef<HTMLElement>(null);
-  const pin = useRef<HTMLDivElement>(null);
-
-  // When the grid is taller than the window, it pins with its bottom edge on
-  // the window's, so every tile stays in view while they arrive.
-  useLayoutEffect(() => {
-    const el = pin.current;
-    if (!el) return;
-    const place = () => el.style.setProperty("--pin-top", `${Math.min(0, window.innerHeight - el.offsetHeight)}px`);
-    place();
-    const ro = new ResizeObserver(place);
-    ro.observe(el);
-    window.addEventListener("resize", place);
-    return () => {
-      ro.disconnect();
-      window.removeEventListener("resize", place);
-    };
-  }, []);
-
-  const { scrollYProgress } = useScroll({ target: track, offset: ["start 0.4", "end end"] });
-
   return (
-    <section ref={track} id="moneda-local" aria-labelledby="features-title" className="section pinned">
-      <div ref={pin} className="frame pinned__stage">
+    <section id="moneda-local" aria-labelledby="features-title" className="section">
+      <div className="frame">
         <div className="section-head section-head--center">
           <h2 id="features-title" data-reveal className="h2 h2--xl">
             {t("heading")}
@@ -131,7 +93,7 @@ export default function Features({ lang }: { lang: string }) {
         </div>
 
         <div className="bento">
-          <FadeTile progress={scrollYProgress} index={0} className="tile tile--large">
+          <article data-reveal style={slot(0)} className="tile tile--large">
             <div className="tile__copy">
               <h3 className="tile__title">{local.title}</h3>
               <p className="tile__body">{local.body}</p>
@@ -148,9 +110,9 @@ export default function Features({ lang }: { lang: string }) {
                 <AppShot name="app-home" lang={lang} />
               </Phone>
             </div>
-          </FadeTile>
+          </article>
 
-          <FadeTile progress={scrollYProgress} index={1} id="personas" className="tile tile--large tile--people">
+          <article data-reveal style={slot(1)} id="personas" className="tile tile--large tile--people">
             <div className="tile__copy">
               <h3 className="tile__title">{people.title}</h3>
               <p className="tile__body">{people.body}</p>
@@ -176,9 +138,9 @@ export default function Features({ lang }: { lang: string }) {
                 ))}
               </ol>
             </div>
-          </FadeTile>
+          </article>
 
-          <FadeTile progress={scrollYProgress} index={2} className="tile tile--large tile--deposit">
+          <article data-reveal style={slot(0)} className="tile tile--large tile--deposit">
             <h3 className="tile__title tile__title--center">{deposit.title}</h3>
             <p className="tile__body tile__body--center">{deposit.body}</p>
             <ul className="source-cloud">
@@ -189,10 +151,10 @@ export default function Features({ lang }: { lang: string }) {
                 </li>
               ))}
             </ul>
-          </FadeTile>
+          </article>
 
           <div className="bento__stack">
-            <FadeTile progress={scrollYProgress} index={3} className="tile tile--small tile--row">
+            <article data-reveal style={slot(1)} className="tile tile--small tile--row">
               <div>
                 <h3 className="tile__title">{custody.title}</h3>
                 <p className="tile__body">{custody.body}</p>
@@ -205,9 +167,9 @@ export default function Features({ lang }: { lang: string }) {
                   <path d="M60 80v12" stroke="#ffffff" strokeWidth="6" strokeLinecap="round" />
                 </svg>
               </div>
-            </FadeTile>
+            </article>
 
-            <FadeTile progress={scrollYProgress} index={4} className="tile tile--small tile--row tile--base">
+            <article data-reveal style={slot(2)} className="tile tile--small tile--row tile--base">
               <div>
                 <h3 className="tile__title">{base.title}</h3>
                 <p className="tile__body">{base.body}</p>
@@ -215,7 +177,7 @@ export default function Features({ lang }: { lang: string }) {
               <div className="tile__art tile__art--side">
                 <img src="/partners/base.svg" alt="Base" width={150} height={40} className="tile__base-logo" />
               </div>
-            </FadeTile>
+            </article>
           </div>
         </div>
       </div>
