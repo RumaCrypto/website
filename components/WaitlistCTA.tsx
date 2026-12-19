@@ -56,7 +56,7 @@ export default function WaitlistCTA({ lang }: { lang: string }) {
                   autoComplete="email"
                   className="news__input"
                 />
-                <button type="submit" disabled={loading} className="button">
+                <button type="submit" disabled={loading} className="button button--ink">
                   {loading ? t("sending") : t("cta")}
                 </button>
               </form>
