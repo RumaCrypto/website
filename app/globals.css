@@ -1282,17 +1282,30 @@ p {
   }
 }
 
+/* Stacked: heading, then a compact phone, then the steps that drive it,
+   so the screen a step changes sits right above the step itself. */
 @media (max-width: 899px) {
+  .player {
+    gap: 28px;
+  }
+  .player__list {
+    display: contents;
+  }
   .player__stage {
-    order: -1;
+    order: 1;
     min-height: 0;
+    padding: 28px 16px 20px;
+  }
+  .player__steps {
+    order: 2;
+    margin-top: 0;
   }
 }
 
 @media (max-width: 599px) {
   .player__phone {
-    width: 260px;
-    height: 565px;
+    width: 210px;
+    height: 456px;
   }
 }
 
