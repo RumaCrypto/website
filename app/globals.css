@@ -370,6 +370,13 @@ p {
   .hero__inner {
     grid-template-columns: 1.15fr 0.85fr;
   }
+
+  /* The phone is taller than the copy: hang the copy from the top of the
+     phone instead of centring it, so the headline sits high in the fold. */
+  .hero__copy {
+    align-self: start;
+    padding-top: clamp(24px, 7vh, 80px);
+  }
 }
 
 /* Sized so the longest authored line, "pra sua família", stays on one line */
