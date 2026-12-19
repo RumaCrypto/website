@@ -3,6 +3,8 @@
 .next
 node_modules
 .vercel
+.claude
+.mcp.json
 
 # Source legal documents (their text lives in lib/legal-docs)
 *.docx

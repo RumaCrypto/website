@@ -66,6 +66,9 @@ function sourceList(labels: SourceLabels) {
   ];
 }
 
+/** Stagger slot within a grid row: tiles that arrive together cascade briefly. */
+const slot = (i: number) => ({ "--i": i }) as CSSProperties;
+
 /**
  * Benefits as a bento: a real screen peeking from the first large tile, how
  * dollars become local currency person to person in the second, then where money comes
@@ -90,7 +93,7 @@ export default function Features({ lang }: { lang: string }) {
         </div>
 
         <div className="bento">
-          <article data-reveal className="tile tile--large">
+          <article data-reveal style={slot(0)} className="tile tile--large">
             <div className="tile__copy">
               <h3 className="tile__title">{local.title}</h3>
               <p className="tile__body">{local.body}</p>
@@ -109,7 +112,7 @@ export default function Features({ lang }: { lang: string }) {
             </div>
           </article>
 
-          <article id="personas" data-reveal style={{ "--i": 1 } as CSSProperties} className="tile tile--large tile--people">
+          <article data-reveal style={slot(1)} id="personas" className="tile tile--large tile--people">
             <div className="tile__copy">
               <h3 className="tile__title">{people.title}</h3>
               <p className="tile__body">{people.body}</p>
@@ -137,7 +140,7 @@ export default function Features({ lang }: { lang: string }) {
             </div>
           </article>
 
-          <article data-reveal style={{ "--i": 2 } as CSSProperties} className="tile tile--large tile--deposit">
+          <article data-reveal style={slot(0)} className="tile tile--large tile--deposit">
             <h3 className="tile__title tile__title--center">{deposit.title}</h3>
             <p className="tile__body tile__body--center">{deposit.body}</p>
             <ul className="source-cloud">
@@ -151,7 +154,7 @@ export default function Features({ lang }: { lang: string }) {
           </article>
 
           <div className="bento__stack">
-            <article data-reveal style={{ "--i": 3 } as CSSProperties} className="tile tile--small tile--row">
+            <article data-reveal style={slot(1)} className="tile tile--small tile--row">
               <div>
                 <h3 className="tile__title">{custody.title}</h3>
                 <p className="tile__body">{custody.body}</p>
@@ -166,7 +169,7 @@ export default function Features({ lang }: { lang: string }) {
               </div>
             </article>
 
-            <article data-reveal style={{ "--i": 4 } as CSSProperties} className="tile tile--small tile--row tile--base">
+            <article data-reveal style={slot(2)} className="tile tile--small tile--row tile--base">
               <div>
                 <h3 className="tile__title">{base.title}</h3>
                 <p className="tile__body">{base.body}</p>
