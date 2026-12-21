@@ -169,8 +169,8 @@
       "body": "Suas chaves, seu dinheiro. Sua carteira é sua e só você controla: a Ruma não guarda seus fundos."
     },
     "deposit": {
-      "title": "Deposite de",
-      "body": "Coloque dólares na sua carteira a partir de uma exchange, P2P ou qualquer carteira."
+      "title": "Adicione de",
+      "body": "Coloque dólares na sua carteira a partir do seu meio de pagamento local (P2P com MercadoPago, PIX, Bre-B ou transferência), de uma exchange ou de qualquer carteira."
     },
     "deposit_sources": {
       "wallet": "Outra carteira",

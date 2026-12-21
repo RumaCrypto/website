@@ -169,11 +169,11 @@
       "body": "Tus llaves, tu dinero. Tu billetera es tuya y solo tú la controlas: Ruma no guarda tus fondos."
     },
     "deposit": {
-      "title": "Deposita desde",
-      "body": "Carga dólares a tu billetera desde un exchange, P2P o cualquier wallet."
+      "title": "Agrega desde",
+      "body": "Carga dólares a tu billetera desde tu medio local (P2P con MercadoPago, PIX, Bre-B, o transferencia), un exchange o cualquier billetera."
     },
     "deposit_sources": {
-      "wallet": "Otra wallet",
+      "wallet": "Otra billetera",
       "more": "Más"
     },
     "base": {

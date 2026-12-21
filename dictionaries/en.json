@@ -169,8 +169,8 @@
       "body": "Your keys, your money. Your wallet is yours and only you control it: Ruma doesn’t hold your funds."
     },
     "deposit": {
-      "title": "Deposit from",
-      "body": "Add dollars to your wallet from an exchange, P2P or any wallet."
+      "title": "Add from",
+      "body": "Add dollars to your wallet from your local payment method (P2P with MercadoPago, PIX, Bre-B, or bank transfer), an exchange or any wallet."
     },
     "deposit_sources": {
       "wallet": "Another wallet",
