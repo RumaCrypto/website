@@ -335,7 +335,7 @@ p {
 
 
 @media (prefers-reduced-motion: no-preference) {
-  .js .toast__sub {
+  .js .toast__text {
     animation: swap-in 480ms var(--ease-expo) both;
   }
 }
@@ -510,6 +510,8 @@ p {
 
 .toast__text {
   display: flex;
+  /* keeps the card from resizing between most messages */
+  min-width: 150px;
   flex-direction: column;
 }
 
