@@ -22,7 +22,7 @@
     "account_initial": "V",
     "done_title": "Pronto!",
     "done_account": "Sua conta",
-    "beta_tag": "Beta",
+    "beta_tag": "Beta fechada",
     "beta_text": "Versão de teste: pode ter erros"
   },
   "rails": {
@@ -113,13 +113,13 @@
   },
   "beta_banner": {
     "prefix": "No Android?",
-    "message": "Teste a beta do Ruma antes que ela chegue à Play Store.",
+    "message": "Teste a beta fechada do Ruma antes que ela chegue à Play Store.",
     "cta": "Baixar",
     "dismiss": "Fechar"
   },
   "beta": {
     "badge": "Beta · Android",
-    "title": "Teste a beta do Ruma",
+    "title": "Teste a beta fechada do Ruma",
     "subtitle": "Tenha acesso antecipado ao build de Android antes que ele chegue à Play Store. Espere pontas soltas — seu feedback define o que lançamos.",
     "meta_version": "Versão",
     "meta_released": "Publicada",
@@ -177,7 +177,7 @@
     }
   },
   "beta_faq": {
-    "badge": "Beta",
+    "badge": "Beta fechada",
     "heading": "Ruma está em Beta",
     "text": "É uma versão inicial que estamos testando com as primeiras pessoas. Antes de usar, veja o que você precisa saber.",
     "feedback": "Algo não funciona?",
